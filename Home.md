@@ -2,10 +2,9 @@
 
 ## Basics ##
 
-[Setting up your own development version](Setting-Up-Your-Development-Version-Of-TextFlows)
-[Creating a package](creating-a-package)
-
-[Creating a widget](widget)
+*[Setting up your own development version](Setting-Up-Your-Development-Version-Of-TextFlows)
+* [Creating a package](creating-a-package)
+* [Creating a widget](widget)
 
 [Creating a widget - example](widget-example) (wrapper of a REST Web service)
 
