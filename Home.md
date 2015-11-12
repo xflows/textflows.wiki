@@ -1,4 +1,6 @@
-# TextFlows development wiki #
+# TextFlows #
+
+TextFlows is an open-source online platform for composition, execution, and sharing of interactive text mining and natural language processing workflows. 
 
 ## Basics ##
 
