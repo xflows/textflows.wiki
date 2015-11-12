@@ -2,11 +2,10 @@
 
 ## Basics ##
 
-*[Setting up your own development version](Setting-Up-Your-Development-Version-Of-TextFlows)
+* [Setting up your own development version](Setting-Up-Your-Development-Version-Of-TextFlows)
 * [Creating a package](creating-a-package)
 * [Creating a widget](widget)
-
-[Creating a widget - example](widget-example) (wrapper of a REST Web service)
+* [Creating a widget - example](widget-example) (wrapper of a REST Web service)
 
 ## Advanced ##
 
@@ -14,7 +13,6 @@
 
 ## Widget packages docs ##
 
-[Installing requirements for the MySQL and ILP packages](Installing-Requirements-For-The-Ilp-Package)
-
-[Installing requirements for the Sentimental Fonts widget](Installing-requirements-for-the-sentimental-fonts-widget)
-[Decision support package](Decision-Support-Package-Documentation)
+* [Installing requirements for the MySQL and ILP packages](Installing-Requirements-For-The-Ilp-Package)
+* [Installing requirements for the Sentimental Fonts widget](Installing-requirements-for-the-sentimental-fonts-widget)
+* [Decision support package](Decision-Support-Package-Documentation)
