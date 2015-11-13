@@ -1,4 +1,4 @@
-# Local installation of the TextFlows project #
+# Local installation #
 ## Prerequisites ##
 
 - python = 2.7.x
