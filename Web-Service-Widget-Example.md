@@ -43,12 +43,12 @@ In our case, we did the following on the web page where the widget information i
 * as a last step here, we defined the inputs and outputs
     * there was one input defined with
         * `text` as its Name
-*** `txt` as its Short name
-*** and `inp1` as the Variable for that input
-** and one output defined with
-*** `sentiment score` as its Name
-*** `ses` as its Short name
-*** and `out1` as the Variable for that output
+        * `txt` as its Short name
+        * and `inp1` as the Variable for that input
+    * and one output defined with
+        * `sentiment score` as its Name
+        * `ses` as its Short name
+        * and `out1` as the Variable for that output
 
 We must press the Save button in order to save the information about the widget. We can then leave the web page.
 
