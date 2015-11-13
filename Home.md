@@ -5,9 +5,9 @@ TextFlows is an open-source online platform for composition, execution, and shar
 ## Basics ##
 
 * [Setting up your own development version](Setting-Up-Your-Development-Version-Of-TextFlows)
-* [Creating a package](creating-a-package)
-* [Creating a widget](widget)
-* [Creating a widget - example](widget-example) (wrapper of a REST Web service)
+* [Creating a package](Package-Development)
+* [Creating a widget](Widget-Development)
+* [Creating a widget - example](Widget-example) (wrapper of a REST Web service)
 
 ## Advanced ##
 
