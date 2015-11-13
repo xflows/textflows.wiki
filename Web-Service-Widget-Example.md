@@ -41,8 +41,8 @@ In our case, we did the following on the web page where the widget information i
 * for Category, we selected `Creativity` as we want it to be shown under Creativity in the widget menu
 * we left then all the rest of the form empty down to the Package, where we set it to the existing package `creativity`
 * as a last step here, we defined the inputs and outputs
-** there was one input defined with
-*** `text` as its Name
+    * there was one input defined with
+        * `text` as its Name
 *** `txt` as its Short name
 *** and `inp1` as the Variable for that input
 ** and one output defined with
@@ -108,6 +108,6 @@ When you are ready to make your widget available to others, push it to the TextF
 * if you receive anything new, always run: `python manage.py import_all`  (beware: this will run over your locally changed widgets, if you did not export them yet as instructed in Step 3)
 * add the changed files (the library.py and any others) to be committed, e.g.: `git add workflows/creativity/library.py`
 * commit, e.g.: `git commit workflows/creativity/library.py`
-* push it from the local repository to the ConCreTe one: `git push`
+* push it from the local repository to the TextFlows one: `git push`
 
 That's it.
